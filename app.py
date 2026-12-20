@@ -9,6 +9,7 @@ from groq import Groq
 load_dotenv()
 
 st.set_page_config(page_title="AYUSH BHARDWAJ AI", page_icon="🤖")
+st.image("ai logo ayush.png", width=130)
 st.title("🤖 AYUSH BHARDWAJ AI")
 st.caption("Your intelligent assistant | 20 questions per browser session per day")
 
