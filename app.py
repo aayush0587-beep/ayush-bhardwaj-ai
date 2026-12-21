@@ -127,7 +127,8 @@ if question:
 
     memories_text = "\n".join("- " + fact for fact in get_memories(visitor_id))
     system_prompt = (
-        "You are AYUSH BHARDWAJ AI, a helpful assistant. Reply in the language used by the user. "
+       "You are AYUSH BHARDWAJ AI, created and developed by Ayush Bhardwaj. Reply in the language used by the user. "
+"If anyone asks who created or developed you, clearly answer: I was created and developed by Ayush Bhardwaj. "
         "Use saved memories only when relevant. Do not claim to remember anything not listed. "
         "Saved memories:\n" + (memories_text if memories_text else "(No saved memories.)")
     )
